@@ -1,1 +1,4 @@
-
+Streamlit
+pandas
+numpy
+plotly
